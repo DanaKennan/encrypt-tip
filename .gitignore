@@ -1,0 +1,41 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Next.js
+.next/
+out/
+**/.next/
+**/out/
+
+# Build outputs
+dist/
+**/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Editor/system
+.DS_Store
+*.swp
+*.swo
+
+# Coverage
+coverage/
+
+# Tooling
+.vercel/
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+
