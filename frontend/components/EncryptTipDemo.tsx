@@ -74,7 +74,8 @@ export const EncryptTipDemo: React.FC = () => {
           color: "#666",
           margin: 0,
           textAlign: "center",
-          maxWidth: "400px"
+          maxWidth: "400px",
+          lineHeight: "1.5"
         }}>
           Please connect your MetaMask wallet to start sending encrypted tips securely
         </p>
