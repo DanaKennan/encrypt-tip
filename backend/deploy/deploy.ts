@@ -10,7 +10,8 @@ const func: DeployFunction = async function (hre: HardhatRuntimeEnvironment) {
     log: true,
   });
 
-  console.log(`EncryptedTip contract: `, deployed.address);
+  console.log(`EncryptedTip contract deployed at: ${deployed.address}`);
+  console.log(`Network: ${hre.network.name}`);
 };
 export default func;
 func.id = "deploy_encrypted_tip"; // id required to prevent reexecution
