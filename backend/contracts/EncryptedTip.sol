@@ -30,7 +30,6 @@ contract EncryptedTip is ZamaEthereumConfig {
         // FHE.allow(_creatorTotals[creator], msg.sender);
 
         // Forward the attached ETH to the creator
-        // This ensures the tip amount is transferred along with the encrypted record
         if (msg.value > 0) {
             (bool success, ) = payable(creator).call{value: msg.value}("");
             require(success, "ETH transfer failed");

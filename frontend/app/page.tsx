@@ -39,14 +39,6 @@ export default function Page() {
           }}>
             Zama FHEVM dApp — Privacy-Preserving Tipping Platform
           </p>
-          <p style={{
-            fontSize: "14px",
-            color: "#999",
-            margin: "8px 0 0 0",
-            fontWeight: "400"
-          }}>
-            Send tips with fully homomorphic encryption
-          </p>
         </header>
         <EncryptTipDemo />
       </div>

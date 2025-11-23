@@ -80,10 +80,6 @@ const config: HardhatUserConfig = {
       evmVersion: "cancun",
     },
   },
-  // FHEVM plugin configuration
-  fhevm: {
-    network: "hardhat",
-  },
   typechain: {
     outDir: "types",
     target: "ethers-v6",
